@@ -4,7 +4,7 @@ Video in painting wiki using optical flow. Video in painting has evolved a diffe
 
 ![ex_screenshot](https://github.com/Longseabear/GetOutFromMyVideo/blob/master/upload/figure4.png?raw=true)
 
-# 1. [Introduction](https://github.com/Longseabear/GetOutFromMyVideo/wiki/1.-Introduction)
+# 1. [Introduction](https://github.com/Longseabear/GetOutFromMyVideo/wiki/Introduction)
 
 # 2. [System Structure and Implementation](https://github.com/Longseabear/GetOutFromMyVideo/wiki/System-Structure-and-Implementation)
 
