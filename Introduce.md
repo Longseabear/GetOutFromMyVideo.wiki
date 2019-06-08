@@ -1,5 +1,5 @@
 
-![Figure_1](https://github.com/Longseabear/GetOutFromMyVideo/blob/master/upload/figure6.png?raw=true)
+![Figure_1](https://github.com/Longseabear/GetOutFromMyVideo/blob/master/upload/figure7.png?raw=true)
 
 The smartphone market is steadily growing. Especially, mobile media editing software such as photo and video has become more important as services such as social networks become popular in mobile environment. The company 'Adobe Photoshop', which is a representative company, released 'Photoshop Fix' for mobile, and other photo editing applications such as 'Photo Wonder'.
 
